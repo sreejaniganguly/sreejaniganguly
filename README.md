@@ -11,8 +11,8 @@
 ## 🛠️Technologies & Tools:
 ![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,vscode,git)
 
-## Languages:
-![My Skills](https://skillicons.dev/icons?i=,c,c++,python)
+# Languages:
+![My Skills](https://skillicons.dev/icons?i=,c,C++,python)
 
 ---
 
