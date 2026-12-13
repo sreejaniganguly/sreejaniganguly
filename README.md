@@ -9,7 +9,7 @@
 ---
 
 ## 🛠️Technologies & Tools:
-![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,vscode,git)
+![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,typescript,vscode,git)
 
 ---
 
