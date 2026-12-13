@@ -9,13 +9,13 @@
 ---
 
 ## 🛠️Technologies & Tools:
-Languages:![My Skills](https://skillicons.dev/icons?i=,javacsript,typescript,python,cpp)
+Languages:![My Skills](https://skillicons.dev/icons?i=,js,typescript,python,cpp)
 
-Frontend: ![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,typescript)
+Frontend:![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,typescript)
 
-Backend: ![My Skills](https://skillicons.dev/icons?i=,fastapi,django,flask)
+Backend:![My Skills](https://skillicons.dev/icons?i=,fastapi,django,flask)
 
-Tools: ![My Skills](https://skillicons.dev/icons?i=,vscode,git)
+Tools:![My Skills](https://skillicons.dev/icons?i=,vscode,git)
 
 ---
 
