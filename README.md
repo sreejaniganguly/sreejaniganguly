@@ -9,7 +9,10 @@
 ---
 
 ## 🛠️Technologies & Tools:
-Frontend: ![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,typescript,fastapi,django,flask,vscode,git)
+Languages:  ![My Skills](https://skillicons.dev/icons?i=,javacsript,typescript,python,c++)
+Frontend: ![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,typescript)
+Backend: ![My Skills](https://skillicons.dev/icons?i=,fastapi,django,flask)
+Tools: ![My Skills](https://skillicons.dev/icons?i=,vscode,git)
 
 ---
 
