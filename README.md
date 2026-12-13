@@ -8,7 +8,7 @@
 
 ---
 
-## 🛠️Technologies & Tools:
+## 🛠️Current Stack:
 Languages:![My Skills](https://skillicons.dev/icons?i=,js,typescript,python,cpp)
 
 Frontend:![My Skills](https://skillicons.dev/icons?i=,html,css,js,react,typescript)
